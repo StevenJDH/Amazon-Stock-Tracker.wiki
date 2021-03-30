@@ -5,3 +5,11 @@
 **Q: What programming language does this use?**
 
 **A:** The program was built using C# in Visual Studio 2019 using .NET 5 for Windows.
+
+**Q: Why don't I get a notification with `In-Stock` items?**
+
+**A:** Notifications are triggered only when an item goes from `Out of Stock` to `In-Stock`, and not for the initial check made when starting the application. You can test to see if notifications are working by going to `Tools > Test Notifications`, and if there is an item in the list with an `In-Stock` status, you will get the voice notification along with any email and SMS services you have configured.
+
+**Q: Can I resize the application?**
+
+**A:** No, not at the moment. For now, the size of the application window is fixed, but I may change this in a future release.
