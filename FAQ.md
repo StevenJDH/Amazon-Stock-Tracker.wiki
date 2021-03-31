@@ -13,3 +13,7 @@
 **Q: Can I resize the application?**
 
 **A:** No, not at the moment. For now, the size of the application window is fixed, but I may change this in a future release.
+
+**Q: What does the `Redirected` status mean?**
+
+**A:** On some Amazon product pages where there is more than one product option/variation to choose from, Amazon will randomly redirect you to one of the other options when one item goes out of stock even if you specified the correct ASIN. This strange behavior is not specific to any country, but when it does occur, Amazon generally corrects it within 48 hours, so there's nothing you can do until then.
