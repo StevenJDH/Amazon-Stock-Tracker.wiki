@@ -1,12 +1,12 @@
 For those that are running Visual Studio on high DPI systems using a setting of 125% (120) DPI or more, opening this project will cause the WinFroms designer to scale different size and location information for the application's UI on subsequent saves. This will break the DPI support for lower DPI systems and cause elements of the application to display incorrectly. Microsoft is aware of the issue, but they haven't yet fixed it since Visual Studio got DPI aware support. As such, there is a well-known workaround where the Visual Studio IDE has to be set to DPI unaware to develop desktop application more consistently.
 
 ## Setting Visual Studio 2019 to DPI Unaware
-Copy the following script to a file called `Visual Studio 2019 Not DPI Aware.reg`:
+Copy the following script to a file called `Visual Studio 2019 DPI Unaware.reg`, and substitute `Enterprise` with your edition:
 
 ```reg
 Windows Registry Editor Version 5.00
 
-;Makes VS 2019 DPI unaware so that apps using WinForms will display incorrectly on low and high DPI machines. 
+;Makes VS 2019 DPI unaware so that apps using WinForms will display correctly on low and high DPI machines. 
 ;The VS 2017 technique of this fix MUST be removed or .NET 5 WinForms will be specifically impacted without
 ;the possibility to build for lower DPI systems.
 
@@ -19,7 +19,7 @@ Windows Registry Editor Version 5.00
 After creating the file, run the script, and next time you start Visual Studio, it will be DPI unaware.
 
 ## Setting Visual Studio 2019 back to DPI Aware
-Copy the following script to a file called `Visual Studio 2019 DPI Aware.reg`:
+Copy the following script to a file called `Visual Studio 2019 DPI Aware.reg`, and substitute `Enterprise` with your edition:
 
 ```reg
 Windows Registry Editor Version 5.00
