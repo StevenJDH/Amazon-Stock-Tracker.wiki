@@ -9,7 +9,7 @@ Amazon Stock Tracker is a tool to monitor the in-stock status of products on Ama
 <details>
 <summary><b>Answer</b></summary>
 
-The program was built using C# in Visual Studio 2019 using .NET 5 for Windows.
+The program was initially built using C# in Visual Studio 2019 using .NET 5 for Windows. Later versions now use Visual Studio 2022 with .NET 6 for Windows.
 </details>
 
 #### Why don't I get a notification with `In-Stock` items?
