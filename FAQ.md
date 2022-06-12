@@ -32,3 +32,10 @@ No, not at the moment. For now, the size of the application window is fixed, but
 
 On some Amazon product pages where there is more than one product option/variation to choose from, Amazon will randomly redirect you to one of the other options when one item goes out of stock even if you specified the correct ASIN. This strange behavior is not specific to any country, but when it does occur, Amazon generally corrects it within 48 hours, so there's nothing you can do until then.
 </details>
+
+#### I've installed the .NET Runtime as prompted, but the app still doesn't open. How can I make it work?
+<details>
+<summary><b>Answer</b></summary>
+
+Make sure you are installing the `.NET Desktop Runtime` and not the `.NET Runtime`. There are several flavors on that download page, so it is easy to grab the wrong one.
+</details>
