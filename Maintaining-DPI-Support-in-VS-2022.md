@@ -1,5 +1,7 @@
 For those that are running Visual Studio on high DPI systems using a setting of 125% (120) DPI or more, opening this project will cause the WinFroms designer to scale different size and location information for the application's UI on subsequent saves. This will break the DPI support for lower DPI systems and cause elements of the application to display incorrectly. Microsoft is aware of the issue, but they haven't yet fixed it since Visual Studio got DPI aware support. As such, there is a well-known workaround where the Visual Studio IDE has to be set to DPI unaware to develop desktop application more consistently.
 
+**UPDATE:** For Visual Studio 2022 v17.8 or later, please see [Maintaining DPI Support in VS 2026](https://github.com/StevenJDH/Amazon-Stock-Tracker/wiki/Maintaining-DPI-Support-in-VS-2026) as this is the latest recommended approach that will work for this version as well.
+
 ## Setting Visual Studio 2022 to DPI Unaware
 Copy the following script to a file called `Visual Studio 2022 DPI Unaware.reg`, and substitute `Enterprise` with your edition:
 
